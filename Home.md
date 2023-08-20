@@ -1,1 +1,7 @@
-Welcome to the publishing-wiki wiki!
+Welcome to my wiki
+
+* one
+* two
+* three
+
+
