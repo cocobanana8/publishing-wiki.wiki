@@ -1,7 +1,4 @@
----
-title: Collectibles
-layout: base.njk
----
+
 
 
 
