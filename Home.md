@@ -1,4 +1,5 @@
-Welcome to my wiki
+
+# Welcome to my wiki
 
 * one
 * two
